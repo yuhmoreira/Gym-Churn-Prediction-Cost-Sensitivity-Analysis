@@ -1,3 +1,5 @@
+<p align="center"><img src="images/header.png" alt="" width="100%"></p>
+
 # Gym churn: who is worth a retention offer?
 
 Predicts which gym members are likely to leave and answers a money question: **who should receive a retention offer, if it costs money and does not always work?**
